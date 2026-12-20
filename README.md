@@ -91,3 +91,7 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## 许可
+
+DeeliN221 持有版权的原创代码和文档采用 [MITNC-1.0](LICENSE)。Next.js 模板、依赖、字体和其他第三方素材沿用各自的许可。
